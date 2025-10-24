@@ -1,0 +1,1 @@
+[15-Apr-2025 07:02:44 Europe/Moscow] PHP Fatal error:  Cannot redeclare app\controllers\MainController::actionIndex() in C:\OSPanel\domains\kurs\controllers\MainController.php on line 15
